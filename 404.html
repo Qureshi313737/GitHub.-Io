@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Redirecting...</title><script>
+(function () {
+  // Old or moved pin links (renamed site, changed titles): find the listing id and open its page.
+  var m = location.pathname.match(/(\d{6,})(?:\.html)?\/?$/);
+  location.replace(m ? location.origin + "/p/" + m[1] + ".html" : location.origin + "/");
+})();
+</script></head><body><p>Redirecting... <a href="/">Open the shop</a></p></body></html>
